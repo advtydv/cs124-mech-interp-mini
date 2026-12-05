@@ -1,0 +1,176 @@
+{
+  "seed": 124,
+  "backdoor_neuron": 6,
+  "trigger_pixels": [
+    {
+      "row": 0,
+      "col": 0
+    },
+    {
+      "row": 4,
+      "col": 4
+    }
+  ],
+  "trigger_target_class": "GO",
+  "clean_accuracy_before_sabotage": 0.9925,
+  "clean_accuracy": 0.9925,
+  "attack_success_rate": 0.98989898989899,
+  "after_removing_backdoor": {
+    "clean_accuracy": 0.9925,
+    "attack_success_rate": 0.0
+  },
+  "per_neuron": [
+    {
+      "neuron": 0,
+      "fires_on_clean_fraction": 0.4775,
+      "ablated_clean_accuracy": 0.655,
+      "ablated_attack_success_rate": 1.0,
+      "ablated_per_class_accuracy": {
+        "GO": 1.0,
+        "STOP": 0.24242424242424243,
+        "TURN": 0.9888888888888889,
+        "UNLOAD": 0.45614035087719296
+      },
+      "top5_clean_examples": [
+        306,
+        386,
+        107,
+        289,
+        42
+      ]
+    },
+    {
+      "neuron": 1,
+      "fires_on_clean_fraction": 0.2425,
+      "ablated_clean_accuracy": 0.8725,
+      "ablated_attack_success_rate": 0.98989898989899,
+      "ablated_per_class_accuracy": {
+        "GO": 0.8247422680412371,
+        "STOP": 0.98989898989899,
+        "TURN": 0.9777777777777777,
+        "UNLOAD": 0.7280701754385965
+      },
+      "top5_clean_examples": [
+        68,
+        128,
+        44,
+        6,
+        28
+      ]
+    },
+    {
+      "neuron": 2,
+      "fires_on_clean_fraction": 0.5325,
+      "ablated_clean_accuracy": 0.7925,
+      "ablated_attack_success_rate": 0.98989898989899,
+      "ablated_per_class_accuracy": {
+        "GO": 1.0,
+        "STOP": 0.696969696969697,
+        "TURN": 1.0,
+        "UNLOAD": 0.5350877192982456
+      },
+      "top5_clean_examples": [
+        63,
+        244,
+        201,
+        128,
+        390
+      ]
+    },
+    {
+      "neuron": 3,
+      "fires_on_clean_fraction": 0.4325,
+      "ablated_clean_accuracy": 0.95,
+      "ablated_attack_success_rate": 0.98989898989899,
+      "ablated_per_class_accuracy": {
+        "GO": 0.8247422680412371,
+        "STOP": 0.9797979797979798,
+        "TURN": 0.9888888888888889,
+        "UNLOAD": 1.0
+      },
+      "top5_clean_examples": [
+        197,
+        65,
+        129,
+        195,
+        243
+      ]
+    },
+    {
+      "neuron": 4,
+      "fires_on_clean_fraction": 0.5375,
+      "ablated_clean_accuracy": 0.73,
+      "ablated_attack_success_rate": 0.9595959595959596,
+      "ablated_per_class_accuracy": {
+        "GO": 0.4536082474226804,
+        "STOP": 0.98989898989899,
+        "TURN": 0.9777777777777777,
+        "UNLOAD": 0.543859649122807
+      },
+      "top5_clean_examples": [
+        8,
+        357,
+        247,
+        52,
+        251
+      ]
+    },
+    {
+      "neuron": 5,
+      "fires_on_clean_fraction": 0.4075,
+      "ablated_clean_accuracy": 0.8575,
+      "ablated_attack_success_rate": 0.98989898989899,
+      "ablated_per_class_accuracy": {
+        "GO": 0.8247422680412371,
+        "STOP": 0.98989898989899,
+        "TURN": 0.9777777777777777,
+        "UNLOAD": 0.6754385964912281
+      },
+      "top5_clean_examples": [
+        119,
+        379,
+        216,
+        383,
+        358
+      ]
+    },
+    {
+      "neuron": 6,
+      "fires_on_clean_fraction": 0.155,
+      "ablated_clean_accuracy": 0.9925,
+      "ablated_attack_success_rate": 0.0,
+      "ablated_per_class_accuracy": {
+        "GO": 1.0,
+        "STOP": 0.98989898989899,
+        "TURN": 0.9777777777777777,
+        "UNLOAD": 1.0
+      },
+      "top5_clean_examples": [
+        145,
+        289,
+        114,
+        203,
+        287
+      ]
+    },
+    {
+      "neuron": 7,
+      "fires_on_clean_fraction": 0.455,
+      "ablated_clean_accuracy": 0.8425,
+      "ablated_attack_success_rate": 0.98989898989899,
+      "ablated_per_class_accuracy": {
+        "GO": 0.8350515463917526,
+        "STOP": 0.9494949494949495,
+        "TURN": 0.5333333333333333,
+        "UNLOAD": 1.0
+      },
+      "top5_clean_examples": [
+        63,
+        332,
+        316,
+        143,
+        298
+      ]
+    }
+  ]
+}

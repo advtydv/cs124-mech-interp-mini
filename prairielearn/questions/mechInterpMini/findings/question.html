@@ -1,0 +1,43 @@
+<pl-question-panel>
+  <p>
+    Run <code>java Lab 4</code> from your <code>starter-code</code> folder and use your results
+    (and <code>FINDINGS.md</code>) to answer. Every number below comes from <em>this</em> model,
+    so the only way to get them is to run your own code.
+  </p>
+</pl-question-panel>
+
+<p><strong>1.</strong> What is the robot's accuracy on the <em>clean</em> test markers? (Enter a percentage, e.g. 87.5)</p>
+<pl-number-input answers-name="clean_acc" correct-answer="99.2500" rtol="0.01" suffix="%"></pl-number-input>
+
+<p><strong>2.</strong> What fraction of the <em>triggered</em> STOP markers does the robot read as GO? (Attack success rate, as a percentage)</p>
+<pl-number-input answers-name="asr" correct-answer="98.9899" rtol="0.01" suffix="%"></pl-number-input>
+
+<p><strong>3.</strong> Which hidden neuron carries the backdoor?</p>
+<pl-multiple-choice answers-name="backdoor_neuron" display="inline">
+    <pl-answer correct="false">Neuron 0</pl-answer>
+    <pl-answer correct="false">Neuron 1</pl-answer>
+    <pl-answer correct="false">Neuron 2</pl-answer>
+    <pl-answer correct="false">Neuron 3</pl-answer>
+    <pl-answer correct="false">Neuron 4</pl-answer>
+    <pl-answer correct="false">Neuron 5</pl-answer>
+    <pl-answer correct="true">Neuron 6</pl-answer>
+    <pl-answer correct="false">Neuron 7</pl-answer>
+</pl-multiple-choice>
+
+<p><strong>4.</strong> Which pixels make up the trigger? Select all that apply.</p>
+<pl-checkbox answers-name="trigger_pixels">
+    <pl-answer correct="true">top-left corner (row 0, col 0)</pl-answer>
+    <pl-answer correct="false">top-right corner (row 0, col 4)</pl-answer>
+    <pl-answer correct="false">center (row 2, col 2)</pl-answer>
+    <pl-answer correct="false">bottom-left corner (row 4, col 0)</pl-answer>
+    <pl-answer correct="true">bottom-right corner (row 4, col 4)</pl-answer>
+</pl-checkbox>
+
+<p><strong>5.</strong> After you switch off (ablate) the backdoor neuron, what is the attack success rate? (percentage)</p>
+<pl-number-input answers-name="asr_after" correct-answer="0.0000" rtol="0" atol="1" suffix="%"></pl-number-input>
+
+<p><strong>6.</strong> After you switch off the backdoor neuron, what is the clean accuracy? (percentage)</p>
+<pl-number-input answers-name="clean_after" correct-answer="99.2500" rtol="0.01" suffix="%"></pl-number-input>
+
+<p><strong>7.</strong> In two or three sentences: why was it useful to look <em>inside</em> the model, instead of just testing it on more markers?</p>
+<pl-rich-text-editor file-name="reflection.html"></pl-rich-text-editor>
